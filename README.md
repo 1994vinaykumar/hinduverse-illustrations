@@ -17,7 +17,7 @@ These are AI-generated artistic interpretations from HinduVerse 101. Story names
 
 Episode | Story | PNGs | ZIP
 --- | --- | ---: | ---:
-01 | Hinduism Explained | 55 | [↓ 115 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/01-hinduism.zip)
+01 | [Hinduism Explained](https://youtu.be/i2woscFRwVU) | 55 | [↓ 115 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/01-hinduism.zip)
 02 | Do Hindus Worship One God or Many? | 61 | [↓ 126 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/02-one-god-many-forms.zip)
 03 | Is Karma Really What Goes Around Comes Around? | 61 | [↓ 128 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/03-karma.zip)
 04 | What Happens After Death in Hinduism? | 50 | [↓ 110 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/04-rebirth.zip)
@@ -52,7 +52,7 @@ Episode | Story | PNGs | ZIP
 33 | The Warrior Who Could Choose When to Die | 83 | [↓ 190 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/33-bhishma.zip)
 34 | Why Did Breaking a Bow Decide Who Married Sita? | 81 | [↓ 186 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/34-sita-swayamvara.zip)
 35 | Why Enter a Battle Formation You Don’t Know How to Escape? | 81 | [↓ 184 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/35-abhimanyu-chakravyuha.zip)
-01 | Hinduism Explained • Extended edition | 24 | [↓ 49 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/art-ecf3423d/01-hinduism-extended.zip)
+01 | [Hinduism Explained • Extended edition](https://youtu.be/i2woscFRwVU) | 24 | [↓ 49 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/art-ecf3423d/01-hinduism-extended.zip)
 
 ## How the catalogue works
 
