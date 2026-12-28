@@ -30,9 +30,17 @@ function draw(){
  s.querySelector('small').textContent='Episode '+d.episode+' · '+d.images.length+' illustrations'
  s.querySelector('h2').textContent=d.title
  const a=s.querySelector('a')
+ if(d.youtube && /^[a-zA-Z0-9_-]{11}$/.test(d.youtube)){
+  const watch=document.createElement('a')
+  watch.href='https://www.youtube.com/watch?v='+d.youtube
+  watch.textContent='Watch episode ↗'
+  watch.style.display='inline-block';watch.style.margin='10px 14px'
+  a.after(watch)
+ }
+ if(!d.images.length)a.style.display="none"
  a.href=zip(d)
  a.textContent='Download ZIP ↓ '+Math.round(d.bytes/1e6)+' MB'
- const showRelated=pick.value||q.value.trim()
+ const showRelated=!d.images.length||pick.value||q.value.trim()
  const ids=d.images.map(r=>r.id)
  const other=showRelated?d.related.filter(id=>!ids.includes(id)&&owner.has(id)):[]
  if(other.length)s.querySelector('small').textContent+=' in pack · '+other.length+' from other packs'
