@@ -18,7 +18,7 @@ These are AI-generated artistic interpretations from HinduVerse 101. Story names
 Episode | Story | PNGs | ZIP
 --- | --- | ---: | ---:
 01 | [Hinduism Explained](https://youtu.be/i2woscFRwVU) | 55 | [↓ 115 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/01-hinduism.zip)
-02 | Do Hindus Worship One God or Many? | 61 | [↓ 126 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/02-one-god-many-forms.zip)
+02 | [Do Hindus Worship One God or Many?](https://youtu.be/OKN-wr4wXN8) | 61 | [↓ 126 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/02-one-god-many-forms.zip)
 03 | Is Karma Really What Goes Around Comes Around? | 61 | [↓ 128 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/03-karma.zip)
 04 | What Happens After Death in Hinduism? | 50 | [↓ 110 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/04-rebirth.zip)
 05 | Why Did Krishna Drive Arjuna’s Chariot? | 56 | [↓ 127 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/05-krishna-arjuna.zip)
