@@ -15,9 +15,12 @@ const main=document.querySelector('main'),dlg=document.querySelector('dialog'),q
 dlg.querySelector('button').onclick=()=>dlg.close()
 const aliases={5:'mahabharata gita',12:'krishna arjuna mahabharata',16:'mahabharata pandavas shakuni',17:'ganesh ganapati',18:'rama sita',19:'kanha',20:'neelkanth',21:'pandavas mahabharata',22:'ramayana lakshmana',23:'mahabharata drona',24:'govardhana',25:'vishnu hiranyakashipu',27:'ramayana',28:'mahabharata',29:'bhagiratha',30:'mahabharata yudhishthira',31:'vishnu',33:'mahabharata',34:'ramayana rama',35:'mahabharata'}
 fetch('catalog.json').then(r=>r.json()).then(data=>{
+const owner=new Map()
+for(const d of data)for(const r of d.images)owner.set(r.id,[d,r])
+const zip=d=>'https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/'+(d.tag||'v1.0')+'/'+d.slug+'.zip'
 for(const d of data)pick.add(new Option(d.slug.replaceAll('-',' '),d.slug))
 function draw(){
- main.replaceChildren();let total=0
+ main.replaceChildren();let total=0;const displayed=new Set()
  for(const d of data){
  if(pick.value&&pick.value!==d.slug)continue
  const tags=(d.title+' '+d.slug+' '+(aliases[d.episode]||'')).toLowerCase().replaceAll('-',' ')
@@ -27,13 +30,18 @@ function draw(){
  s.querySelector('small').textContent='Episode '+d.episode+' · '+d.images.length+' illustrations'
  s.querySelector('h2').textContent=d.title
  const a=s.querySelector('a')
- a.href='https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/'+d.slug+'.zip'
+ a.href=zip(d)
  a.textContent='Download ZIP ↓ '+Math.round(d.bytes/1e6)+' MB'
- for(const [i,r] of d.images.entries()){
+ const showRelated=pick.value||q.value.trim()
+ const ids=d.images.map(r=>r.id)
+ const other=showRelated?d.related.filter(id=>!ids.includes(id)&&owner.has(id)):[]
+ if(other.length)s.querySelector('small').textContent+=' in pack · '+other.length+' from other packs'
+ for(const [i,id] of [...ids,...other].entries()){
+ const [pack,r]=owner.get(id)
  const btn=document.createElement('button'),im=new Image()
- im.loading='lazy';im.src='previews/'+r.id+'.webp';im.alt=d.title+' • Illustration '+(i+1)
- btn.append(im);s.lastChild.append(btn);total++
- btn.onclick=()=>{dlg.querySelector('img').src=im.src;dlg.querySelector('h2').textContent=d.title;dlg.querySelector('p').textContent=r.id+'.png · '+r.width+' × '+r.height;dlg.querySelector('a').replaceWith(a.cloneNode(true));dlg.showModal()}
+ im.loading='lazy';im.src='previews/'+r.id+'.webp';im.alt=pack.title+' • Illustration '+(i+1)
+ btn.append(im);if(pack!==d)btn.append("From pack "+pack.episode);s.lastChild.append(btn);displayed.add(id);total=displayed.size
+ btn.onclick=()=>{dlg.querySelector('img').src=im.src;dlg.querySelector('h2').textContent=pack.title;dlg.querySelector('p').textContent=r.id+'.png · '+r.width+' × '+r.height;const link=dlg.querySelector('a');link.href=zip(pack);link.textContent='Download pack '+pack.episode+' ↓ '+Math.round(pack.bytes/1e6)+' MB';dlg.showModal()}
  }
  main.append(s)
  }
