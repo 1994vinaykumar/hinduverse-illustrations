@@ -1,8 +1,8 @@
 # HinduVerse 101 · Illustration library
 
-**2,006 full-resolution PNG illustrations across 35 episode collections.** Free for personal, educational and commercial projects. Credit is optional.
+**2,030 full-resolution PNG illustrations across 36 episode collections.** Free for personal, educational and commercial projects. Credit is optional.
 
-[Browse the gallery](https://1994vinaykumar.github.io/hinduverse-illustrations/) · [Download collections](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/tag/v1.0) · [Reuse terms](ARTWORK.txt)
+[Browse the gallery](https://1994vinaykumar.github.io/hinduverse-illustrations/) · [Download collections](https://github.com/1994vinaykumar/hinduverse-illustrations/releases) · [Reuse terms](ARTWORK.txt)
 
 <img src="previews/17-ganesha-d00fc7e933.webp" width="32%" alt="ganesha episode artwork"> <img src="previews/22-hanuman-sanjivani-c126251c57.webp" width="32%" alt="hanuman episode artwork"> <img src="previews/24-krishna-govardhan-be95eb313f.webp" width="32%" alt="krishna episode artwork"> 
 <img src="previews/32-krishna-kaliya-2763acb973.webp" width="32%" alt="krishna episode artwork"> <img src="previews/16-yudhishthira-dice-game-af12267454.webp" width="32%" alt="yudhishthira episode artwork"> <img src="previews/29-shiva-ganga-1aa4bac770.webp" width="32%" alt="shiva episode artwork"> 
@@ -52,6 +52,7 @@ Episode | Story | PNGs | ZIP
 33 | The Warrior Who Could Choose When to Die | 83 | [↓ 190 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/33-bhishma.zip)
 34 | Why Did Breaking a Bow Decide Who Married Sita? | 81 | [↓ 186 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/34-sita-swayamvara.zip)
 35 | Why Enter a Battle Formation You Don’t Know How to Escape? | 81 | [↓ 184 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/35-abhimanyu-chakravyuha.zip)
+01 | Hinduism Explained • Extended edition | 24 | [↓ 49 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/art-ecf3423d/01-hinduism-extended.zip)
 
 ## How the catalogue works
 
