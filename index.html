@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HinduVerse 101 • Illustration library</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#fffbef;color:#202f35;font:16px/1.55 system-ui}header,main,footer{max-width:1280px;margin:auto;padding:28px 4%}header{border-bottom:1px solid #d9cdb7}b,small{letter-spacing:.12em;text-transform:uppercase;color:#974317;font-weight:700}h1,h2{font:normal clamp(32px,5vw,66px)/1.07 Georgia;margin:.3em 0}h2{font-size:clamp(24px,3vw,36px)}input,select,button,a.pack{padding:12px;border:1px solid #99896e;border-radius:8px;font:inherit;color:inherit;background:white;max-width:100%}input{width:380px}a{color:#11635b}a.pack{display:inline-block;background:#13544d;color:white;text-decoration:none;border:0}section{margin-bottom:46px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:10px;margin:18px 0}button{border:0;cursor:pointer;padding:0;overflow:hidden;background:#eddabc}img{width:100%;display:block;aspect-ratio:16/9;object-fit:contain}button:hover{outline:3px solid #ce632b}dialog{width:min(530px,94%);border:0;border-radius:12px;padding:24px;overflow-wrap:anywhere}dialog::backdrop{background:#12282bbd}dialog button{padding:10px}nav{display:flex;flex-wrap:wrap;gap:10px}small{font-size:12px}
+</style>
+<header><b>HinduVerse 101</b><h1>Illustration library</h1>
+<p>Free AI-generated artwork for stories, classrooms and creative projects. Commercial use welcome. Credit optional. <a href="ARTWORK.txt">Reuse terms</a> · <a href="https://github.com/1994vinaykumar/hinduverse-illustrations">GitHub</a></p>
+<nav><input id="q" type="search" aria-label="Search episode topics" placeholder="Try Krishna, Shiva or Ramayana"><select id="pick" aria-label="Collection"><option value="">All collections</option></select></nav>
+<p id="count" aria-live="polite"></p></header><main>Loading illustrations…</main>
+<dialog><img alt="Selected preview"><h2></h2><p></p><a class="pack"></a> <button>Close</button></dialog>
+<footer>Episode names describe the collection. Individual scenes may differ. Interpretations vary across traditions. <a href="#">Back to top ↑</a></footer>
+<script>
+const main=document.querySelector('main'),dlg=document.querySelector('dialog'),q=document.querySelector('#q'),pick=document.querySelector('#pick')
+dlg.querySelector('button').onclick=()=>dlg.close()
+const aliases={5:'mahabharata gita',12:'krishna arjuna mahabharata',16:'mahabharata pandavas shakuni',17:'ganesh ganapati',18:'rama sita',19:'kanha',20:'neelkanth',21:'pandavas mahabharata',22:'ramayana lakshmana',23:'mahabharata drona',24:'govardhana',25:'vishnu hiranyakashipu',27:'ramayana',28:'mahabharata',29:'bhagiratha',30:'mahabharata yudhishthira',31:'vishnu',33:'mahabharata',34:'ramayana rama',35:'mahabharata'}
+fetch('catalog.json').then(r=>r.json()).then(data=>{
+for(const d of data)pick.add(new Option(d.slug.replaceAll('-',' '),d.slug))
+function draw(){
+ main.replaceChildren();let total=0
+ for(const d of data){
+ if(pick.value&&pick.value!==d.slug)continue
+ const tags=(d.title+' '+d.slug+' '+(aliases[d.episode]||'')).toLowerCase().replaceAll('-',' ')
+ if(!q.value.toLowerCase().trim().split(/\s+/).every(x=>tags.includes(x)))continue
+ const s=document.createElement('section')
+ s.innerHTML='<small></small><h2></h2><a class="pack"></a><div class="grid"></div>'
+ s.querySelector('small').textContent='Episode '+d.episode+' · '+d.images.length+' illustrations'
+ s.querySelector('h2').textContent=d.title
+ const a=s.querySelector('a')
+ a.href='https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/'+d.slug+'.zip'
+ a.textContent='Download ZIP ↓ '+Math.round(d.bytes/1e6)+' MB'
+ for(const [i,r] of d.images.entries()){
+ const btn=document.createElement('button'),im=new Image()
+ im.loading='lazy';im.src='previews/'+r.id+'.webp';im.alt=d.title+' • Illustration '+(i+1)
+ btn.append(im);s.lastChild.append(btn);total++
+ btn.onclick=()=>{dlg.querySelector('img').src=im.src;dlg.querySelector('h2').textContent=d.title;dlg.querySelector('p').textContent=r.id+'.png · '+r.width+' × '+r.height;dlg.querySelector('a').replaceWith(a.cloneNode(true));dlg.showModal()}
+ }
+ main.append(s)
+ }
+ document.querySelector('#count').textContent=total+' illustrations in '+main.children.length+' collections'
+ if(!total)main.textContent='No matching stories. Try another name or clear the filter.'
+}
+q.oninput=pick.onchange=draw;draw()
+}).catch(()=>main.textContent='Unable to load the catalogue. Please reload or use the GitHub link above.')
+</script></html>
