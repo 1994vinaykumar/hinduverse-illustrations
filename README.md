@@ -33,7 +33,7 @@ Episode | Story | PNGs | ZIP
 14 | Why Would a God Come Down to Earth? | 24 | [↓ 53 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/14-avatars.zip)
 15 | Ramayana or Mahabharata? How to Tell the Two Epics Apart | 59 | [↓ 132 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/15-ramayana-mahabharata.zip)
 16 | [How a Game of Dice Cost a King His Kingdom](https://youtu.be/fH_OCAVgGSY) | 63 | [↓ 140 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/16-yudhishthira-dice-game.zip)
-17 | Why Does Ganesha Have an Elephant’s Head? | 61 | [↓ 132 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/17-ganesha.zip)
+17 | [Why Does Ganesha Have an Elephant’s Head?](https://youtu.be/UiuPsyA9aKc) | 61 | [↓ 132 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/17-ganesha.zip)
 18 | Why Did Hanuman Tear Open His Chest? | 63 | [↓ 137 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/18-hanuman-devotion.zip)
 19 | She Looked Inside Her Son’s Mouth and Saw the Universe | 65 | [↓ 138 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/19-krishna-yashoda.zip)
 20 | Why Did Shiva Drink Poison to Save the World? | 65 | [↓ 150 MB](https://github.com/1994vinaykumar/hinduverse-illustrations/releases/download/v1.0/20-shiva-samudra-manthan.zip)
